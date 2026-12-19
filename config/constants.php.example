@@ -1,0 +1,9 @@
+<?php
+// Copy to config/constants.php and/or set these environment variables
+// on the server. Do not commit real credentials.
+//   DB_HOST=localhost
+//   DB_USER=your_db_user
+//   DB_PASSWORD=your_db_password
+define('HOST', getenv('DB_HOST') ?: 'localhost');
+define('USER', getenv('DB_USER') ?: 'root');
+define('PASSWORD', getenv('DB_PASSWORD') ?: '');
